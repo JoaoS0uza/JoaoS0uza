@@ -1,44 +1,40 @@
-# Instalação — Cyberpunk Profile
+# Instalação — Unix Terminal Profile
 
-## 1. Antes de publicar
+## Substituir a versão anterior
 
-Este é um **modelo de perfil futuro**, em inglês. O README de perfil do GitHub exige um repositório público, portanto pode ser visto por qualquer pessoa, mesmo que você não divulgue o link. Mantenha o aviso de prévia até obter as credenciais. Se quiser preparar tudo em privado, use um repositório privado comum e só transfira o conteúdo quando estiver pronto. Não há IDs de credenciais, certificados ou links de projetos inventados.
+1. Faça backup do seu repositório de perfil. Dentro do clone, confira `git remote -v` (deve apontar para `JoaoS0uza/JoaoS0uza`), `git status` e `git branch --show-current`.
+2. Extraia o ZIP e copie o conteúdo de `github_unix_profile` para a raiz do clone, substituindo os arquivos de mesmo nome. Preserve `.git`.
+3. Os antigos `assets/banner.svg` e `assets/certifications.svg` não são mais usados. Se forem apenas os arquivos da versão anterior, remova-os com `git rm --ignore-unmatch assets/banner.svg assets/certifications.svg`.
+4. Confira as alterações e publique (não use force push):
 
-## 2. Instalar
+```cmd
+git add README.md SETUP.md assets .github/workflows/snake.yml
+git status
+git commit -m "Redesign profile - Unix Terminal"
+git push
+```
 
-1. Extraia este ZIP. A pasta `github_cyberpunk` é a raiz dos arquivos do repositório.
-2. Crie um repositório público chamado `JoaoS0uza`, exatamente igual ao seu usuário (se já existir, use o existente). Faça backup de arquivos anteriores.
-3. Copie `README.md`, `assets/` e `.github/` para a raiz do repositório. O diretório `.github` pode ficar oculto no explorador. Use Git local para preservar a hierarquia. O arquivo `SETUP.md` é opcional.
-4. Faça commit e push para a branch padrão. Se for usar Git local, dentro do clone, após copiar os arquivos: `git add README.md assets .github/workflows/snake.yml` / `git commit -m "feat: cyberpunk profile"` / `git push`.
-5. Abra https://github.com/JoaoS0uza para conferir. O GitHub só renderiza o perfil quando o repositório com o mesmo nome é público e tem README na raiz.
+O repositório precisa ser público, com README na raiz, para aparecer no perfil. O aviso de prévia das credenciais deve permanecer enquanto elas não tiverem sido obtidas; não divulgue links de verificação fictícios.
 
-## 3. Ativar a animação
+## Snake
 
-1. Abra a aba Actions do repositório e habilite workflows se solicitado.
-2. Selecione **Generate contribution snake** e clique em **Run workflow** na branch padrão.
-3. O workflow gera o SVG com dados reais e atualiza `assets/snake.svg`. O arquivo inicial contém apenas uma mensagem de inicialização, não dados fictícios.
-4. Se o push falhar com erro de permissão, confira Settings → Actions → General e as políticas de branch. O workflow solicita apenas `contents: write` para publicar o SVG. Não precisa de PAT. Não desabilite proteções de branch; se o push direto não for permitido, adapte o fluxo para PR ou mantenha o SVG manual.
-5. A execução diária está configurada para 04:27 UTC. Para parar, desabilite o workflow. O agendamento é sujeito à disponibilidade e regras do GitHub Actions.
+Em Actions, selecione **Generate contribution snake** e execute **Run workflow** na branch padrão. O workflow usa dados reais do GitHub, substitui `assets/snake.svg` e tenta publicar a atualização diariamente. As regras de proteção da branch podem impedir push direto; adapte para PR caso necessário. Não desabilite proteções. Revise as ações de terceiros e fixe hashes confiáveis antes de ativar. Não é preciso adicionar um PAT. A primeira imagem é apenas uma mensagem de inicialização.
 
-## 4. Personalizar
+## Personalização
 
-- Paleta: fundo `#0c1223`, ciano `#22d3ee`, magenta `#e879f9`, roxo `#a78bfa` e bordas `#384466`. Os SVGs em `assets/` são editáveis com qualquer editor de texto ou editor vetorial.
-- Quando conquistar uma certificação, substitua `—` na tabela pelo link de verificação real. Remova o aviso de prévia e a indicação TARGET no SVG apenas quando todas as credenciais exibidas tiverem sido conquistadas; alternativamente, ajuste o cartão individual para indicar o status real de cada uma.
-- Os seis espaços de projeto têm `COMING SOON`. Troque esse texto por um link real, sem alterar os demais cartões. A seção Connect tem um comentário para LinkedIn, e-mail profissional e portfólio.
-- GitHub não permite aplicar CSS próprio à página de perfil inteira; o tema está nos SVGs, badges e widgets. O tema da interface do GitHub é configurado separadamente nas preferências da conta.
+Paleta: fundo #101413, verde #9acc91, texto #e0e4e1, cinza #a4afa8, borda #34403a. O banner PNG é exatamente o aprovado; os outros recursos locais são SVGs editáveis. A lista de certificações usa badges de texto com ícones de marca quando disponíveis, não imagens oficiais de credenciais. Substitua as células de verificação por links reais após emissão e os placeholders de projetos por links aos repositórios. O tema escuro da interface inteira do GitHub é definido separadamente em Settings > Appearance.
 
-## 5. Widgets externos
+## Serviços externos
 
-O README usa serviços públicos, sujeitos a cache, limites e indisponibilidade. Nenhuma estatística foi fabricada. Caso um widget falhe, remova seu bloco `<a>...</a>` ou use uma instância própria do serviço. Não insira tokens em URLs ou no README.
+Os badges, typing, stats, streak, gráfico e trophies dependem de serviços externos; podem falhar ou sofrer limites. Trophies fica em uma seção recolhível. Nenhum dado de atividade foi inventado. Remova o bloco de um widget se ficar indisponível. Não coloque tokens nas URLs.
 
-- [Profile README](https://docs.github.com/en/account-and-profile/how-tos/profile-customization/managing-your-profile-readme)
-- [Shields](https://shields.io/)
-- [Skill Icons](https://github.com/tandpfun/skill-icons)
-- [Typing SVG](https://github.com/DenverCoder1/readme-typing-svg)
-- [GitHub Readme Stats](https://github.com/anuraghazra/github-readme-stats)
-- [Streak Stats](https://github.com/DenverCoder1/github-readme-streak-stats)
-- [Activity Graph](https://github.com/ashutosh00710/github-readme-activity-graph)
-- [Trophies](https://github.com/ryo-ma/github-profile-trophy)
-- [Contribution Snake](https://github.com/Platane/snk)
+- https://docs.github.com/en/account-and-profile/how-tos/profile-customization/managing-your-profile-readme
+- https://shields.io/
+- https://github.com/DenverCoder1/readme-typing-svg
+- https://github.com/anuraghazra/github-readme-stats
+- https://github.com/DenverCoder1/github-readme-streak-stats
+- https://github.com/ashutosh00710/github-readme-activity-graph
+- https://github.com/ryo-ma/github-profile-trophy
+- https://github.com/Platane/snk
 
-O workflow usa ações de terceiros referenciadas por tags de versão. Para maior segurança de cadeia de suprimentos, revise o código e fixe os hashes completos dos commits confiáveis antes de ativar o workflow. A renderização em produção e o workflow não foram executados nesta entrega.
+Verificação local: referências aos assets, sintaxe XML dos SVGs, YAML e integridade ZIP. Não houve execução do workflow nem teste de renderização no GitHub.

@@ -1,123 +1,139 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="João Souza | Software Engineering and Cybersecurity" width="100%" />
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=19&amp;duration=3000&amp;pause=900&amp;color=22D3EE&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Software+Engineering;Cybersecurity+%7C+Blue+Team;Networks+%7C+Cloud+%7C+Infrastructure;Read.+Understand.+Test.+Document.+Improve." alt="Software engineering, cybersecurity, networks and cloud" />
-
-  [![GitHub](https://img.shields.io/badge/GitHub-JoaoS0uza-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JoaoS0uza)
-  ![Brazil](https://img.shields.io/badge/Bahia-Brazil-22D3EE?style=for-the-badge&labelColor=111827)
-  ![Focus](https://img.shields.io/badge/Focus-Cybersecurity-E879F9?style=for-the-badge&labelColor=111827)
-  ![English](https://img.shields.io/badge/Language-PT%20%7C%20EN-A78BFA?style=for-the-badge&labelColor=111827)
-
-  [About](#-about-me) · [Stack](#-technical-stack) · [Certifications](#-certification-wall) · [Projects](#-project-grid) · [Activity](#-github-telemetry)
+  <img src="assets/banner.png" alt="João Souza — Software Engineering / Cybersecurity" width="100%" />
+  <br />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=17&amp;duration=3500&amp;pause=1400&amp;color=9ACC91&amp;center=true&amp;vCenter=true&amp;width=680&amp;height=36&amp;lines=Understand+systems.%3BBuild+reliable+software.%3BSecure+the+infrastructure." alt="Understand systems. Build reliable software. Secure the infrastructure." />
 </div>
 
-> [!NOTE]
-> **Future-state profile draft.** The certification wall below previews my intended professional profile after completing the listed credentials. It is not a claim of current certification. Credential links will be added after issuance.
+<p align="center">
+  <a href="#01--profile">profile</a> · <a href="#02--toolkit">toolkit</a> · <a href="#03--credentials">credentials</a> · <a href="#04--projects">projects</a> · <a href="#05--activity">activity</a>
+</p>
 
-## 🧬 About me
+## 01 / profile
 
-<img src="assets/terminal.svg" alt="Terminal: João Souza, software engineering student, infrastructure and security" width="100%" />
+<img src="assets/terminal.svg" alt="João Souza, Software Engineering undergraduate, Bahia, Brazil. Focus: cybersecurity and infrastructure." width="100%" />
 
-I am a Software Engineering undergraduate from Bahia, Brazil, interested in the intersection of reliable software, IT infrastructure and cybersecurity. My focus is on understanding systems from the ground up, building secure solutions, and documenting practical learning through hands-on projects.
+I am a Software Engineering undergraduate interested in how software, networks and operating systems work together — and how to make them more reliable and secure. My approach combines primary-source research, hands-on labs and technical documentation.
 
-| Focus area | Technical interests |
-| :-- | :-- |
-| 🛡 Security operations | SOC, SIEM, threat detection, incident response |
-| 🌐 Infrastructure | TCP/IP, routing, switching, firewalls, VPNs |
-| ☁️ Cloud & identity | Azure, Microsoft Entra ID, Active Directory |
-| 💻 Software engineering | Java, Python, APIs, secure development |
-| 🔬 Security testing | Application security, vulnerability assessment, authorized labs |
+| Domain | Areas of focus |
+| :--- | :--- |
+| `security/` | Security operations, SIEM, incident response and vulnerability management |
+| `network/` | TCP/IP, switching, routing, firewalls and VPNs |
+| `systems/` | Linux, Windows, Active Directory and systems administration |
+| `cloud/` | Microsoft Azure, identity and access management |
+| `development/` | Java, Python, APIs and secure software development |
 
-## ⚡ Technical stack
-
-<div align="center">
+## 02 / toolkit
 
 **Languages & development**
 
-<img src="https://skillicons.dev/icons?i=java,python,js,html,css,react,git,github,vscode&amp;theme=dark&amp;perline=9" alt="Java, Python, JavaScript, HTML, CSS, React, Git, GitHub, VS Code" />
+<p align="center">
+  <img src="https://img.shields.io/static/v1?message=Java&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=&amp;logo=openjdk" alt="Java" />
+  <img src="https://img.shields.io/static/v1?message=Python&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=&amp;logo=python" alt="Python" />
+  <img src="https://img.shields.io/static/v1?message=JavaScript&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=&amp;logo=javascript" alt="JavaScript" />
+  <img src="https://img.shields.io/static/v1?message=HTML&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=&amp;logo=html5" alt="HTML" />
+  <img src="https://img.shields.io/static/v1?message=CSS&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=&amp;logo=css" alt="CSS" />
+  <img src="https://img.shields.io/static/v1?message=React&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=&amp;logo=react" alt="React" />
+  <img src="https://img.shields.io/static/v1?message=Git&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=&amp;logo=git" alt="Git" />
+  <img src="https://img.shields.io/static/v1?message=GitHub&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=&amp;logo=github" alt="GitHub" />
+  <img src="https://img.shields.io/static/v1?message=VS+Code&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=" alt="VS Code" />
+</p>
 
-**Systems, cloud & tooling**
+**Systems & infrastructure**
 
-<img src="https://skillicons.dev/icons?i=linux,ubuntu,kali,windows,powershell,bash,azure,docker,postgres&amp;theme=dark&amp;perline=9" alt="Linux, Ubuntu, Kali, Windows, PowerShell, Bash, Azure, Docker, PostgreSQL" />
+<p align="center">
+  <img src="https://img.shields.io/static/v1?message=Linux&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=&amp;logo=linux" alt="Linux" />
+  <img src="https://img.shields.io/static/v1?message=Ubuntu&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=&amp;logo=ubuntu" alt="Ubuntu" />
+  <img src="https://img.shields.io/static/v1?message=Kali+Linux&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=&amp;logo=kalilinux" alt="Kali Linux" />
+  <img src="https://img.shields.io/static/v1?message=Windows&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=" alt="Windows" />
+  <img src="https://img.shields.io/static/v1?message=PowerShell&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=" alt="PowerShell" />
+  <img src="https://img.shields.io/static/v1?message=Bash&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=&amp;logo=gnubash" alt="Bash" />
+  <img src="https://img.shields.io/static/v1?message=Azure&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=" alt="Azure" />
+  <img src="https://img.shields.io/static/v1?message=Docker&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=&amp;logo=docker" alt="Docker" />
+  <img src="https://img.shields.io/static/v1?message=PostgreSQL&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=&amp;logo=postgresql" alt="PostgreSQL" />
+</p>
 
-**Security & knowledge management**
+**Security & research**
 
-![FortiGate](https://img.shields.io/badge/FortiGate-Firewall-DC2626?style=for-the-badge&labelColor=111827)
-![Wireshark](https://img.shields.io/badge/Wireshark-Network%20Analysis-22D3EE?style=for-the-badge&logo=wireshark&logoColor=white&labelColor=111827)
-![Wazuh](https://img.shields.io/badge/Wazuh-SIEM-818CF8?style=for-the-badge&labelColor=111827)
-![Nmap](https://img.shields.io/badge/Nmap-Network%20Discovery-22D3EE?style=for-the-badge&labelColor=111827)
-![Burp Suite](https://img.shields.io/badge/Burp%20Suite-AppSec-F97316?style=for-the-badge&logo=burpsuite&logoColor=white&labelColor=111827)
-![Obsidian](https://img.shields.io/badge/Obsidian-Knowledge%20Base-A78BFA?style=for-the-badge&logo=obsidian&logoColor=white&labelColor=111827)
+<p align="center">
+  <img src="https://img.shields.io/static/v1?message=FortiGate&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=&amp;logo=fortinet" alt="FortiGate" />
+  <img src="https://img.shields.io/static/v1?message=Wireshark&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=&amp;logo=wireshark" alt="Wireshark" />
+  <img src="https://img.shields.io/static/v1?message=Wazuh&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=" alt="Wazuh" />
+  <img src="https://img.shields.io/static/v1?message=Nmap&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=" alt="Nmap" />
+  <img src="https://img.shields.io/static/v1?message=Burp+Suite&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=&amp;logo=burpsuite" alt="Burp Suite" />
+  <img src="https://img.shields.io/static/v1?message=Obsidian&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=&amp;logo=obsidian" alt="Obsidian" />
+</p>
 
-</div>
+<sub>Tools of interest and study; not proficiency ratings.</sub>
 
-*Technologies and areas of focus; icons are not proficiency ratings.*
+## 03 / credentials
 
-## 🏆 Certification wall
-
-<div align="center">
-<img src="assets/certifications.svg" width="100%" alt="Target certification wall: Fortinet NSE 1, 2, 3; Microsoft AZ-900, SC-900; ISC2 CC; Cisco CCST Cybersecurity; INE eJPT; CompTIA Security+" />
-</div>
-
-<!-- Replace the draft notice above and change credential status only when the corresponding credential is issued. Add actual verification URLs, never invented links. -->
+> Future-state profile preview — the credentials below are the planned portfolio, not a statement of current certification. Verification links will be added upon issuance.
 
 | Issuer | Credential | Verification |
-| :-- | :-- | :-- |
-| Fortinet | NSE 1 — Cybersecurity | — |
-| Fortinet | NSE 2 — Cybersecurity | — |
-| Fortinet | NSE 3 — Cybersecurity | — |
-| Microsoft | Azure Fundamentals (AZ-900) | — |
-| Microsoft | Security, Compliance, and Identity Fundamentals (SC-900) | — |
-| ISC2 | Certified in Cybersecurity (CC) | — |
-| Cisco | Certified Support Technician Cybersecurity (CCST) | — |
-| INE Security | Junior Penetration Tester (eJPT) | — |
-| CompTIA | Security+ | — |
+| :--- | :--- | :--- |
+| <img src="https://img.shields.io/static/v1?message=Fortinet&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=&amp;logo=fortinet" alt="Fortinet" /> | NSE 1 — Cybersecurity | — |
+| <img src="https://img.shields.io/static/v1?message=Fortinet&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=&amp;logo=fortinet" alt="Fortinet" /> | NSE 2 — Cybersecurity | — |
+| <img src="https://img.shields.io/static/v1?message=Fortinet&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=&amp;logo=fortinet" alt="Fortinet" /> | NSE 3 — Cybersecurity | — |
+| <img src="https://img.shields.io/static/v1?message=Microsoft&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=" alt="Microsoft" /> | Azure Fundamentals (AZ-900) | — |
+| <img src="https://img.shields.io/static/v1?message=Microsoft&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=" alt="Microsoft" /> | Security, Compliance, and Identity Fundamentals (SC-900) | — |
+| <img src="https://img.shields.io/static/v1?message=ISC2&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=" alt="ISC2" /> | Certified in Cybersecurity (CC) | — |
+| <img src="https://img.shields.io/static/v1?message=Cisco&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=&amp;logo=cisco" alt="Cisco" /> | Certified Support Technician Cybersecurity (CCST) | — |
+| <img src="https://img.shields.io/static/v1?message=INE+Security&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=" alt="INE Security" /> | Junior Penetration Tester (eJPT) | — |
+| <img src="https://img.shields.io/static/v1?message=CompTIA&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=&amp;logo=comptia" alt="CompTIA" /> | Security+ | — |
 
-**Additional training:** Cisco Networking Academy — Introduction to Cybersecurity (course completion; not a professional exam certification).
+**Additional training:** Cisco Networking Academy — Introduction to Cybersecurity (course).
 
-## 🧪 Project grid
+<!-- Insert actual verification URLs after issuance; remove the preview notice only when every listed credential is earned. -->
 
+## 04 / projects
+
+<!-- Replace each COMING SOON with a real repository link. -->
 <table>
   <tr>
-    <td width="50%"><h3>01 / Cybersecurity Labs</h3> <p>Repository: <code>COMING SOON</code></p><!-- Replace with your real repository link. --></td>
-    <td width="50%"><h3>02 / Network Security</h3> <p>Repository: <code>COMING SOON</code></p></td>
+    <td width="50%" valign="top"><h3><code>/01</code> Cybersecurity Labs</h3><p>Hands-on security exercises and technical reports.</p><p><code>COMING SOON</code></p></td>
+    <td width="50%" valign="top"><h3><code>/02</code> Network Security</h3><p>Network topology, segmentation and firewall policies.</p><p><code>COMING SOON</code></p></td>
   </tr>
   <tr>
-    <td><h3>03 / SOC Home Lab</h3> <p>Repository: <code>COMING SOON</code></p></td>
-    <td><h3>04 / Active Directory Lab</h3> <p>Repository: <code>COMING SOON</code></p></td>
+    <td width="50%" valign="top"><h3><code>/03</code> SOC Home Lab</h3><p>Security monitoring, log analysis and incident investigation.</p><p><code>COMING SOON</code></p></td>
+    <td width="50%" valign="top"><h3><code>/04</code> Active Directory Lab</h3><p>Identity, permissions and system hardening.</p><p><code>COMING SOON</code></p></td>
   </tr>
   <tr>
-    <td><h3>05 / Python Security Tools</h3> <p>Repository: <code>COMING SOON</code></p></td>
-    <td><h3>06 / Application Security</h3> <p>Repository: <code>COMING SOON</code></p></td>
+    <td width="50%" valign="top"><h3><code>/05</code> Python Security Tools</h3><p>Automation and defensive security utilities.</p><p><code>COMING SOON</code></p></td>
+    <td width="50%" valign="top"><h3><code>/06</code> Application Security</h3><p>Secure development, testing and remediation.</p><p><code>COMING SOON</code></p></td>
   </tr>
 </table>
 
-## 📡 GitHub telemetry
+## 05 / activity
 
 <div align="center">
-  <a href="https://github.com/anuraghazra/github-readme-stats"><img width="48%" src="https://github-readme-stats.vercel.app/api?username=JoaoS0uza&amp;show_icons=true&amp;theme=tokyonight&amp;bg_color=0c1223&amp;title_color=22d3ee&amp;icon_color=e879f9&amp;text_color=cbd5e1&amp;border_color=384466" alt="GitHub statistics" /></a>
-  <a href="https://github.com/anuraghazra/github-readme-stats"><img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoaoS0uza&amp;layout=compact&amp;theme=tokyonight&amp;bg_color=0c1223&amp;title_color=22d3ee&amp;text_color=cbd5e1&amp;border_color=384466" alt="Repository languages" /></a>
+  <a href="https://github.com/anuraghazra/github-readme-stats"><img src="https://github-readme-stats.vercel.app/api?username=JoaoS0uza&amp;show_icons=true&amp;theme=dark&amp;ring_color=9acc91&amp;bg_color=101413&amp;title_color=9acc91&amp;text_color=e0e4e1&amp;icon_color=9acc91&amp;border_color=34403a" alt="GitHub statistics" width="49%" /></a>
+  <a href="https://github.com/anuraghazra/github-readme-stats"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoaoS0uza&amp;layout=compact&amp;theme=dark&amp;bg_color=101413&amp;title_color=9acc91&amp;text_color=e0e4e1&amp;icon_color=9acc91&amp;border_color=34403a" alt="Repository languages" width="49%" /></a>
   <br />
-  <a href="https://github.com/DenverCoder1/github-readme-streak-stats"><img width="90%" src="https://streak-stats.demolab.com/?user=JoaoS0uza&amp;theme=tokyonight&amp;background=0C1223&amp;border=384466&amp;ring=22D3EE&amp;fire=E879F9&amp;currStreakLabel=22D3EE" alt="GitHub contribution streak" /></a>
+  <a href="https://github.com/DenverCoder1/github-readme-streak-stats"><img src="https://streak-stats.demolab.com/?user=JoaoS0uza&amp;theme=dark&amp;background=101413&amp;border=34403a&amp;ring=9acc91&amp;fire=9acc91&amp;currStreakLabel=9acc91&amp;currStreakNum=e0e4e1&amp;sideNums=e0e4e1&amp;sideLabels=a4afa8&amp;dates=a4afa8" alt="Contribution streak" width="90%" /></a>
   <br />
-  <a href="https://github.com/ashutosh00710/github-readme-activity-graph"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=JoaoS0uza&amp;bg_color=0c1223&amp;color=22d3ee&amp;line=e879f9&amp;point=a78bfa&amp;area=true&amp;hide_border=true" alt="GitHub activity graph" /></a>
+  <a href="https://github.com/ashutosh00710/github-readme-activity-graph"><img src="https://github-readme-activity-graph.vercel.app/graph?username=JoaoS0uza&amp;bg_color=101413&amp;color=e0e4e1&amp;line=9acc91&amp;point=9acc91&amp;area=true&amp;area_color=344d37&amp;hide_border=true" alt="Contribution activity graph" width="100%" /></a>
   <br />
-  <a href="https://github.com/ryo-ma/github-profile-trophy"><img width="100%" src="https://github-profile-trophy.vercel.app/?username=JoaoS0uza&amp;theme=tokyonight&amp;no-frame=true&amp;column=6&amp;margin-w=8" alt="GitHub trophies" /></a>
 </div>
 
-*Statistics come from public GitHub activity; language proportions are not skill ratings.*
+<details>
+<summary>Additional GitHub trophies</summary>
+<br />
+<p align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=JoaoS0uza&amp;theme=matrix&amp;no_frame=true&amp;column=6&amp;margin-w=6" alt="GitHub trophies" width="100%" />
+</p>
+</details>
 
-## 🐍 Contribution snake
+<sub>Live public GitHub activity; repository language proportions are not skill ratings.</sub>
 
-<div align="center">
-  <img src="assets/snake.svg" width="100%" alt="Animated GitHub contribution snake" />
-</div>
+### Contribution snake
 
-## 🔗 Connect
+<img src="assets/snake.svg" width="100%" alt="Animated contribution snake, generated from GitHub activity" />
 
-<div align="center">
+## 06 / connect
 
-[![GitHub](https://img.shields.io/badge/Follow%20me-GitHub-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JoaoS0uza)
-<!-- Add your real LinkedIn, portfolio and professional email links here. -->
+<p align="center">
+  <a href="https://github.com/JoaoS0uza"><img src="https://img.shields.io/static/v1?message=GitHub+%2F+JoaoS0uza&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=&amp;logo=github" alt="GitHub / JoaoS0uza" /></a>
+  <!-- Add real LinkedIn, portfolio or professional email links here. -->
+</p>
 
-<img src="assets/footer.svg" width="100%" alt="Build secure systems. Stay curious." />
-</div>
+<img src="assets/footer.svg" width="100%" alt="Read. Understand. Test. Document. Improve." />
