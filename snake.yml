@@ -1,0 +1,33 @@
+name: Generate contribution snake
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '27 4 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: profile-snake
+  cancel-in-progress: false
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/snake.svg?palette=github-dark&color_snake=#e879f9&color_dots=#172036,#164e63,#0e7490,#22d3ee,#a78bfa
+      - name: Save animation
+        shell: bash
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- assets/snake.svg
+          if git diff --cached --quiet; then
+            echo 'No change'
+          else
+            git commit -m 'chore: update contribution snake'
+            git push
+          fi
