@@ -38,3 +38,14 @@ Os badges, typing, stats, streak, gráfico e trophies dependem de serviços exte
 - https://github.com/Platane/snk
 
 Verificação local: referências aos assets, sintaxe XML dos SVGs, YAML e integridade ZIP. Não houve execução do workflow nem teste de renderização no GitHub.
+
+
+## V3 — Large monochrome toolkit logos
+
+Copy README.md and the new assets/toolkit folder into the existing repository. Do not remove .git. The new section uses 17 local recolored SVGs and 7 Iconify SVG URLs. The latter require the external service to be available.
+
+```cmd
+git add README.md assets/toolkit
+git commit -m "Use monochrome technology logos"
+git push
+```

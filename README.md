@@ -26,42 +26,54 @@ I am a Software Engineering undergraduate interested in how software, networks a
 
 **Languages & development**
 
-<p align="center">
-  <img src="https://img.shields.io/static/v1?message=Java&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=&amp;logo=openjdk" alt="Java" />
-  <img src="https://img.shields.io/static/v1?message=Python&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=&amp;logo=python" alt="Python" />
-  <img src="https://img.shields.io/static/v1?message=JavaScript&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=&amp;logo=javascript" alt="JavaScript" />
-  <img src="https://img.shields.io/static/v1?message=HTML&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=&amp;logo=html5" alt="HTML" />
-  <img src="https://img.shields.io/static/v1?message=CSS&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=&amp;logo=css" alt="CSS" />
-  <img src="https://img.shields.io/static/v1?message=React&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=&amp;logo=react" alt="React" />
-  <img src="https://img.shields.io/static/v1?message=Git&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=&amp;logo=git" alt="Git" />
-  <img src="https://img.shields.io/static/v1?message=GitHub&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=&amp;logo=github" alt="GitHub" />
-  <img src="https://img.shields.io/static/v1?message=VS+Code&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=" alt="VS Code" />
-</p>
+<div align="center">
+<table><tr>
+  <td align="center" width="126"><img src="assets/toolkit/java.svg" alt="Java logo" width="80" height="80" /><br /><sub><b>Java</b></sub></td>
+  <td align="center" width="126"><img src="assets/toolkit/python.svg" alt="Python logo" width="80" height="80" /><br /><sub><b>Python</b></sub></td>
+  <td align="center" width="126"><img src="assets/toolkit/js.svg" alt="JavaScript logo" width="80" height="80" /><br /><sub><b>JavaScript</b></sub></td>
+  <td align="center" width="126"><img src="assets/toolkit/html5.svg" alt="HTML logo" width="80" height="80" /><br /><sub><b>HTML</b></sub></td>
+  <td align="center" width="126"><img src="assets/toolkit/css3-alt.svg" alt="CSS logo" width="80" height="80" /><br /><sub><b>CSS</b></sub></td>
+</tr></table>
+<table><tr>
+  <td align="center" width="126"><img src="assets/toolkit/react.svg" alt="React logo" width="80" height="80" /><br /><sub><b>React</b></sub></td>
+  <td align="center" width="126"><img src="assets/toolkit/git-alt.svg" alt="Git logo" width="80" height="80" /><br /><sub><b>Git</b></sub></td>
+  <td align="center" width="126"><img src="assets/toolkit/github.svg" alt="GitHub logo" width="80" height="80" /><br /><sub><b>GitHub</b></sub></td>
+  <td align="center" width="126"><img src="assets/toolkit/vscode.svg" alt="VS Code logo" width="80" height="80" /><br /><sub><b>VS Code</b></sub></td>
+</tr></table>
+</div>
 
 **Systems & infrastructure**
 
-<p align="center">
-  <img src="https://img.shields.io/static/v1?message=Linux&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=&amp;logo=linux" alt="Linux" />
-  <img src="https://img.shields.io/static/v1?message=Ubuntu&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=&amp;logo=ubuntu" alt="Ubuntu" />
-  <img src="https://img.shields.io/static/v1?message=Kali+Linux&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=&amp;logo=kalilinux" alt="Kali Linux" />
-  <img src="https://img.shields.io/static/v1?message=Windows&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=" alt="Windows" />
-  <img src="https://img.shields.io/static/v1?message=PowerShell&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=" alt="PowerShell" />
-  <img src="https://img.shields.io/static/v1?message=Bash&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=&amp;logo=gnubash" alt="Bash" />
-  <img src="https://img.shields.io/static/v1?message=Azure&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=" alt="Azure" />
-  <img src="https://img.shields.io/static/v1?message=Docker&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=&amp;logo=docker" alt="Docker" />
-  <img src="https://img.shields.io/static/v1?message=PostgreSQL&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=&amp;logo=postgresql" alt="PostgreSQL" />
-</p>
+<div align="center">
+<table><tr>
+  <td align="center" width="126"><img src="assets/toolkit/linux.svg" alt="Linux logo" width="80" height="80" /><br /><sub><b>Linux</b></sub></td>
+  <td align="center" width="126"><img src="assets/toolkit/ubuntu.svg" alt="Ubuntu logo" width="80" height="80" /><br /><sub><b>Ubuntu</b></sub></td>
+  <td align="center" width="126"><img src="assets/toolkit/kalilinux.svg" alt="Kali Linux logo" width="80" height="80" /><br /><sub><b>Kali Linux</b></sub></td>
+  <td align="center" width="126"><img src="assets/toolkit/windows.svg" alt="Windows logo" width="80" height="80" /><br /><sub><b>Windows</b></sub></td>
+  <td align="center" width="126"><img src="https://api.iconify.design/simple-icons/powershell.svg?color=%239ACC91" alt="PowerShell logo" width="64" height="64" /><br /><sub><b>PowerShell</b></sub></td>
+</tr></table>
+<table><tr>
+  <td align="center" width="126"><img src="https://api.iconify.design/simple-icons/gnubash.svg?color=%239ACC91" alt="Bash logo" width="64" height="64" /><br /><sub><b>Bash</b></sub></td>
+  <td align="center" width="126"><img src="https://api.iconify.design/mdi/microsoft-azure.svg?color=%239ACC91" alt="Azure logo" width="64" height="64" /><br /><sub><b>Azure</b></sub></td>
+  <td align="center" width="126"><img src="assets/toolkit/docker.svg" alt="Docker logo" width="80" height="80" /><br /><sub><b>Docker</b></sub></td>
+  <td align="center" width="126"><img src="https://api.iconify.design/simple-icons/postgresql.svg?color=%239ACC91" alt="PostgreSQL logo" width="64" height="64" /><br /><sub><b>PostgreSQL</b></sub></td>
+</tr></table>
+</div>
 
 **Security & research**
 
-<p align="center">
-  <img src="https://img.shields.io/static/v1?message=FortiGate&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=&amp;logo=fortinet" alt="FortiGate" />
-  <img src="https://img.shields.io/static/v1?message=Wireshark&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=&amp;logo=wireshark" alt="Wireshark" />
-  <img src="https://img.shields.io/static/v1?message=Wazuh&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=" alt="Wazuh" />
-  <img src="https://img.shields.io/static/v1?message=Nmap&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=" alt="Nmap" />
-  <img src="https://img.shields.io/static/v1?message=Burp+Suite&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=&amp;logo=burpsuite" alt="Burp Suite" />
-  <img src="https://img.shields.io/static/v1?message=Obsidian&amp;color=202b25&amp;style=flat-square&amp;logoColor=9acc91&amp;label=&amp;logo=obsidian" alt="Obsidian" />
-</p>
+<div align="center">
+<table><tr>
+  <td align="center" width="126"><img src="https://api.iconify.design/simple-icons/fortinet.svg?color=%239ACC91" alt="FortiGate logo" width="64" height="64" /><br /><sub><b>FortiGate</b></sub></td>
+  <td align="center" width="126"><img src="assets/toolkit/wireshark.svg" alt="Wireshark logo" width="80" height="80" /><br /><sub><b>Wireshark</b></sub></td>
+  <td align="center" width="126"><img src="assets/toolkit/wazuh.svg" alt="Wazuh logo" width="80" height="80" /><br /><sub><b>Wazuh</b></sub></td>
+</tr></table>
+<table><tr>
+  <td align="center" width="126"><img src="https://api.iconify.design/file-icons/nmap.svg?color=%239ACC91" alt="Nmap logo" width="64" height="64" /><br /><sub><b>Nmap</b></sub></td>
+  <td align="center" width="126"><img src="assets/toolkit/burpsuite.svg" alt="Burp Suite logo" width="80" height="80" /><br /><sub><b>Burp Suite</b></sub></td>
+  <td align="center" width="126"><img src="https://api.iconify.design/simple-icons/obsidian.svg?color=%239ACC91" alt="Obsidian logo" width="64" height="64" /><br /><sub><b>Obsidian</b></sub></td>
+</tr></table>
+</div>
 
 <sub>Tools of interest and study; not proficiency ratings.</sub>
 
